@@ -1,0 +1,5 @@
+{
+  "name": "AI Gantt Flow",
+  "description": "An AI-powered task management system visualizing workflows with Gantt charts, automated task generation, and AI agent execution.",
+  "requestFramePermissions": []
+}
